@@ -1,0 +1,12 @@
+# Ignore raw data and processed datasets
+Data/
+Dataset/
+*.pkl
+
+# Ignore generated PDFs
+Visualizations/
+*.pdf
+
+# Ignore virtual environments and cache
+venv/
+__pycache__/
